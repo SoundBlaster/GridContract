@@ -1,0 +1,4 @@
+interface:
+  display_name: "GridContract"
+  short_description: "Build and verify Swift atlas and Metal cell layouts"
+  default_prompt: "Use $grid-contract to design a cell record, connect its atlas to a shader, and verify the result in my renderer."

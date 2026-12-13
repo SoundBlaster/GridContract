@@ -2,6 +2,18 @@
 
 Keep the tile order, GPU record layout and shader inputs in sync as your artwork changes.
 
+## One million flowers in a single draw call
+
+The experimental FlowerLab renderer drew a field of one million flowers with a single draw call for the meadow. Each GPU instance held a block of up to 256 flowers. A separate benchmark run on an Apple M4 Pro averaged 117.77 FPS at 1920 × 1280.
+
+FlowerLab also uses GridContract to pack koi skins into an atlas and decode one record per school. Its Metal shader computes each fish's path and tail motion.
+
+![Three schools of koi in the FlowerLab pond, with controls for school size and camera angle.](FlowerLab-Fish.png)
+
+See <doc:Instancing> for the layout and <doc:Performance> for what to measure on your own device.
+
+## Build an atlas
+
 Start with three PNGs and a Swift enum. The build plugin packs one texture, and the macro gives each case a tile rectangle. The renderer chooses the meshes, materials and number of instances.
 
 ```swift

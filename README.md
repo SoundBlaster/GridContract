@@ -15,6 +15,20 @@ Run the GridAtlasDemo scheme on a Mac or iOS simulator. Three cards share
 one generated texture. Change a PNG and build again. The [example guide](Examples/GridAtlasDemo/README.md)
 explains the SwiftPM and native app configurations.
 
+## Use the Codex skill
+
+The [GridContract skill](.agents/skills/grid-contract/SKILL.md) covers atlas
+changes, Swift-to-Metal records and renderer design. To use it in a consuming
+project, copy the whole `.agents/skills/grid-contract/` directory into that
+project's `.agents/skills/` directory. Adding the Swift package alone does
+not install the skill.
+
+Try one of these prompts in Codex.
+
+- `$grid-contract Add a ninth plant and verify the saved keys, UVs and metadata after repacking.`
+- `$grid-contract Trace a wrong fish skin from its enum case to the Metal lookup.`
+- `$grid-contract Design a road mask shared by ground and vegetation. Estimate upload costs for a one-cell edit.`
+
 ## Add an atlas
 
 1. Add the package and link GridContracts and GridRealityKit to the target.
