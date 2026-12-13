@@ -5,3 +5,4 @@ xcuserdata/
 DerivedData/
 /Package.resolved
 **/*.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/
+/docs/

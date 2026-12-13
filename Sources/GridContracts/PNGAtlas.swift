@@ -4,15 +4,24 @@ import Foundation
 import ImageIO
 import UniformTypeIdentifiers
 
+/// An artwork validation or output error from the macOS PNG packer.
 public enum PNGAtlasError: Error, Equatable, LocalizedError {
+    /// The expected file is absent or has a differently spelled name.
     case missing(URL)
+    /// The folder contains a visible PNG without a corresponding key.
     case unexpected(URL)
+    /// The file could not be decoded as a complete, single-frame PNG.
     case invalidPNG(URL)
+    /// The tile dimensions disagree with the reference size, measured in pixels.
     case size(URL, expected: SIMD2<Int>, actual: SIMD2<Int>)
+    /// The key is empty, hidden or contains a path separator or null character.
     case invalidKey(String)
+    /// The grid is invalid, exceeds the canvas limit or cannot be allocated.
     case invalidLayout
+    /// ImageIO could not encode the output at this location.
     case encoding(URL)
 
+    /// The URL associated with a file-specific error, or nil for a layout or key error.
     public var file: URL? {
         switch self {
         case .missing(let url), .unexpected(let url), .invalidPNG(let url),
@@ -21,6 +30,7 @@ public enum PNGAtlasError: Error, Equatable, LocalizedError {
         }
     }
 
+    /// A diagnostic describing the affected tile or packing constraint.
     public var errorDescription: String? {
         switch self {
         case .missing(let url): "Missing \(url.lastPathComponent). Add the PNG or correct its enum raw value."
@@ -42,6 +52,7 @@ public extension AtlasLayout {
     }
 }
 
+/// The macOS host tool’s PNG packer for callers that already have ordered keys and a grid.
 public enum PNGAtlasBuilder {
     /// Build one sRGB atlas using row-major filename stems in the supplied order.
     public static func build(keys: [String], grid: SIMD2<Int>, from directory: URL, to output: URL) throws {

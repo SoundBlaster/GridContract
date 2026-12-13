@@ -4,12 +4,17 @@ import GridContracts
 import ImageIO
 import RealityKit
 
+/// An invalid dimension, byte-pixel count or format detected before the GPU upload.
 public enum AtlasTextureError: Error, Equatable {
+    /// The width or height is nonpositive or the byte count overflows an Int.
     case invalidDimensions(width: Int, height: Int)
+    /// The supplied array length differs from width times height.
     case pixelCountMismatch(expected: Int, actual: Int)
+    /// The requested format cannot be represented by this RGBA8 uploader.
     case unsupportedPixelFormat(PixelFormat)
 }
 
+/// Creates single-mip RealityKit textures from bundled artwork and tightly packed byte records.
 @MainActor
 public enum AtlasTexture {
     /// Upload tightly packed RGBA8 pixels in top-to-bottom row order.

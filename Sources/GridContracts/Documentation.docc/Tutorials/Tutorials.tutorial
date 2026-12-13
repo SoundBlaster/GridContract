@@ -1,0 +1,11 @@
+@Tutorials(name: "GridContract") {
+    @Intro(title: "Build a flower atlas") {
+        See how the order of three Swift cases controls the pixels sampled by a RealityKit mesh.
+    }
+
+    @Chapter(name: "Three flowers, one texture") {
+        Reorder three cards and change a horizontal strip into a vertical one.
+        @Image(source: "AtlasStrip.svg", alt: "Three tiles in order from left to right. Poppy is zero, daisy is one and cornflower is two.")
+        @TutorialReference(tutorial: "doc:FirstAtlas")
+    }
+}

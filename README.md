@@ -1,5 +1,7 @@
 # GridContract
 
+[Documentation](https://soundblaster.github.io/GridContract/) · [First atlas tutorial](https://soundblaster.github.io/GridContract/tutorials/gridcontracts/firstatlas/) · [RealityKit API](https://soundblaster.github.io/GridContract/documentation/gridrealitykit/)
+
 GridContracts provides the `@TextureAtlas` and `@GPURecord` macros and the
 layout types for Metal. GridRealityKit adds a texture loader. GridBuildPlugin
 packs PNGs on the Mac during the build. These are three products of one
@@ -177,8 +179,8 @@ import Foundation
 import GridContracts
 
 let header = try MetalHeader.render([Cell.metalRecord, School.metalRecord])
-// GardenAssetGen metal <output.h>
-let output = URL(fileURLWithPath: CommandLine.arguments[2])
+// GardenAssetGen <output.h>
+let output = URL(fileURLWithPath: CommandLine.arguments[1])
 try FileManager.default.createDirectory(at: output.deletingLastPathComponent(),
                                         withIntermediateDirectories: true)
 try Data(("#pragma once\n" + header).utf8).write(to: output, options: .atomic)
@@ -193,7 +195,7 @@ add a Run Script phase before Compile Sources. An example with standard Xcode pr
 | Input 0 | `$(BUILD_DIR)/$(CONFIGURATION)/GardenAssetGen` |
 | Input 1 | `$(SRCROOT)/Garden/GPURecords.swift` |
 | Output 0 | `$(BUILT_PRODUCTS_DIR)/include/Garden/GridRecords.generated.h` |
-| Script | `"$SCRIPT_INPUT_FILE_0" metal "$SCRIPT_OUTPUT_FILE_0"` |
+| Script | `"$SCRIPT_INPUT_FILE_0" "$SCRIPT_OUTPUT_FILE_0"` |
 
 Use the tool name and shared file paths from your project.
 Only the build host runs the generator. The app uses its precompiled Metal library.
@@ -225,6 +227,22 @@ For a negative compiler check, temporarily enable the
 `GRID_CONTRACT_DIAGNOSTICS` Swift compilation condition on the test target.
 Expect errors for 1 of 8 tiles, 272 tiles, duplicate channels and an unknown
 field. Disable the condition to run the normal test suite.
+
+## Build the manual locally
+
+Run the same script as GitHub Actions from the checkout root on a Mac
+with Xcode 26 or later. Choose a new output directory for each build.
+
+```sh
+site_root=$(mktemp -d)
+bash .github/scripts/build-docs.sh "$site_root/GridContract"
+python3 -m http.server 8080 --bind 127.0.0.1 --directory "$site_root"
+```
+
+Open [the local site](http://127.0.0.1:8080/GridContract/). The script
+merges the GridContracts and GridRealityKit references and validates the
+tutorial, guides, redirects and static assets. Pull requests run the same
+checks. Only builds on `main` can deploy to GitHub Pages.
 
 ## License
 

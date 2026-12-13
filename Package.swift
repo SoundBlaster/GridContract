@@ -11,7 +11,8 @@ let package = Package(
         .plugin(name: "GridBuildPlugin", targets: ["GridBuildPlugin"])
     ],
     dependencies: [
-        .package(url: "https://github.com/swiftlang/swift-syntax", from: "601.0.1")
+        .package(url: "https://github.com/swiftlang/swift-syntax", from: "601.0.1"),
+        .package(url: "https://github.com/swiftlang/swift-docc-plugin", from: "1.5.0")
     ],
     targets: [
         .target(name: "GridAtlasSyntax", dependencies: [

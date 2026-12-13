@@ -1,0 +1,24 @@
+<svg id="atlas-strip" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 320" width="660" height="320">
+ <rect width="660" height="320" rx="26" fill="#103339"/>
+ <defs>
+  <g id="stem" fill="#439B67">
+   <path d="M0 206V78" stroke="#439B67" stroke-width="6"/>
+   <path d="M0 182Q-43 184 -52 141Q-12 144 0 182M0 160Q38 156 47 122Q11 121 0 160"/>
+  </g>
+  <g id="petals">
+   <ellipse cy="-24" rx="15" ry="25"/><ellipse cy="24" rx="15" ry="25"/>
+  </g>
+  <g id="bloom">
+   <use href="#petals"/><use href="#petals" transform="rotate(45)"/>
+   <use href="#petals" transform="rotate(90)"/><use href="#petals" transform="rotate(135)"/>
+  </g>
+  <g id="tile"><rect x="-94" y="20" width="188" height="212" rx="12" fill="#e8f3ed"/><use href="#stem"/></g>
+ </defs>
+ <use href="#tile" x="126"/><use href="#tile" x="330"/><use href="#tile" x="534"/>
+ <use href="#bloom" x="126" y="86" fill="#ee4c3d"/><circle cx="126" cy="86" r="16" fill="#412540"/>
+ <use href="#bloom" x="330" y="86" fill="white"/><circle cx="330" cy="86" r="16" fill="#edac21"/>
+ <use href="#bloom" x="534" y="86" fill="#4167ce"/><circle cx="534" cy="86" r="16" fill="#232859"/>
+ <g text-anchor="middle" font-family="system-ui,sans-serif" font-size="22" fill="white">
+  <text x="126" y="280">0 · poppy</text><text x="330" y="280">1 · daisy</text><text x="534" y="280">2 · cornflower</text>
+ </g>
+</svg>

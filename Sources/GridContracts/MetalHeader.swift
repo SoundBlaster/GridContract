@@ -1,11 +1,16 @@
 /// Build-time Metal source for a set of @GPURecord declarations.
 public enum MetalHeader {
+    /// An error found while validating generated type and channel names.
     public enum Failure: Error, Equatable {
+        /// Two input records would emit the same Metal struct name.
         case duplicateRecord(String)
+        /// The identifier must start with an ASCII letter and contain only ASCII letters, digits or underscores.
         case invalidIdentifier(String)
+        /// Two channels in a record share a field name.
         case duplicateChannel(String)
     }
 
+    /// A description of a Metal struct and its four channels, generated as the record type’s metalRecord property.
     public struct Record {
         fileprivate let name: String
         fileprivate let format: TexelFormat
