@@ -1,12 +1,31 @@
 # GridContract
 
-[Documentation](https://soundblaster.github.io/GridContract/) · [First atlas tutorial](https://soundblaster.github.io/GridContract/tutorials/gridcontracts/firstatlas/) · [RealityKit API](https://soundblaster.github.io/GridContract/documentation/gridrealitykit/)
+![Three schools of koi swimming in the FlowerLab pond.](Sources/GridContracts/Documentation.docc/Resources/FlowerLab-Fish.png)
 
-GridContracts provides the `@TextureAtlas` and `@GPURecord` macros and the
-layout types for Metal. GridRealityKit adds a texture loader. GridBuildPlugin
-packs PNGs on the Mac during the build. These are three products of one
-local package (Swift tools 6.1, SwiftSyntax 601, iOS 26 and macOS 26).
-Only GridRealityKit depends on RealityKit.
+**Build data-driven scenes in Swift and Metal, from meadows to schools of fish.**
+
+[![Swift tools 6.1+](https://img.shields.io/badge/Swift%20tools-6.1%2B-F05138?logo=swift&logoColor=white)](Package.swift)
+[![Swift Package Manager](https://img.shields.io/badge/SwiftPM-supported-F05138)](#add-an-atlas)
+[![iOS 26+](https://img.shields.io/badge/iOS-26%2B-24292F)](Package.swift)
+[![macOS 26+](https://img.shields.io/badge/macOS-26%2B-24292F)](Package.swift)
+[![Metal](https://img.shields.io/badge/Metal-GPU%20records-6554C0)](https://soundblaster.github.io/GridContract/documentation/gridcontracts/customshaders/)
+[![RealityKit](https://img.shields.io/badge/RealityKit-texture%20loader-6554C0)](https://soundblaster.github.io/GridContract/documentation/gridrealitykit/)
+
+[![DocC build and deployment](https://github.com/SoundBlaster/GridContract/actions/workflows/documentation.yml/badge.svg?branch=main)](https://github.com/SoundBlaster/GridContract/actions/workflows/documentation.yml)
+[![Documentation](https://img.shields.io/badge/Documentation-DocC-0969DA)](https://soundblaster.github.io/GridContract/)
+[![First atlas tutorial](https://img.shields.io/badge/Tutorial-First%20atlas-0969DA)](https://soundblaster.github.io/GridContract/tutorials/gridcontracts/firstatlas/)
+[![Demo project](https://img.shields.io/badge/Demo-GridAtlasDemo-0969DA)](Examples/GridAtlasDemo)
+[![Codex skill](https://img.shields.io/badge/Codex-GridContract%20skill-0969DA)](.agents/skills/grid-contract/SKILL.md)
+
+[![Apache 2.0 license](https://img.shields.io/badge/License-Apache%202.0-2DA44E)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/SoundBlaster/GridContract?logo=github)](https://github.com/SoundBlaster/GridContract)
+[![Open GitHub issues](https://img.shields.io/github/issues/SoundBlaster/GridContract?logo=github)](https://github.com/SoundBlaster/GridContract/issues)
+
+Drop in your PNGs and declare your variants in a Swift enum. GridContract packs the texture atlas at build time and keeps tile IDs and UVs in sync with your artwork. Describe your cell or group data in Swift and generate the matching Metal decoder for your renderer.
+
+In the experimental FlowerLab renderer, **one million flowers fit in a single draw call for the meadow**. A separate run averaged 117.77 FPS on an Apple M4 Pro at 1920 × 1280. In the pond above, each school has one data record and the shader animates the individual koi.
+
+The package targets iOS 26 and macOS 26 with Swift tools 6.1 and SwiftSyntax 601. GridContracts provides the `@TextureAtlas` and `@GPURecord` macros. GridBuildPlugin packs PNGs on the Mac, and GridRealityKit adds a RealityKit texture loader.
 
 ## Try it
 
