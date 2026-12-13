@@ -15,6 +15,7 @@ def validate(site, base, module):
     start = f"./documentation/{module.lower()}/"
     require((site / ".nojekyll").is_file(), "Missing .nojekyll")
     require(start in (site / "index.html").read_text(), f"Missing redirect to {start}")
+    require((site / "theme-settings.json").is_file(), "Missing DocC theme settings")
     expected = [
         "documentation/gridcontracts", "documentation/gridrealitykit",
         "tutorials/tutorials", "tutorials/gridcontracts/firstatlas",
