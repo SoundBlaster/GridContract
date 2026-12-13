@@ -9,11 +9,12 @@ import GridContracts
 
 @TextureAtlas
 enum Flower: String {
-    case red = "poppy", daisy, cornflower
+    case red = "poppy"
+    case daisy, cornflower
 }
 
 let tile = Flower.daisy.uvRect
-let id = Flower.daisy.typeID  // 1
+let id = Flower.daisy.typeID
 ```
 
 Open the [sample project](https://github.com/SoundBlaster/GridContract/tree/main/Examples/GridAtlasDemo) or follow <doc:GettingStarted> to add an atlas to an existing app. The package targets macOS 26 and iOS 26. The PNG compiler runs on a Mac.

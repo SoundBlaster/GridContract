@@ -42,6 +42,10 @@ def main() -> int:
 """
 
     output.mkdir(parents=True, exist_ok=True)
+    # Some DocC releases request this file even when the catalog has no custom theme.
+    theme = output / "theme-settings.json"
+    if not theme.exists():
+        theme.write_text("{}\n", encoding="utf-8")
     (output / ".nojekyll").touch()
     (output / "index.html").write_text(document, encoding="utf-8")
     print(f"Prepared {output}: .nojekyll and redirect to {module_url}")
