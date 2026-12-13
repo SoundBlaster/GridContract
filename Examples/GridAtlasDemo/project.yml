@@ -1,0 +1,8 @@
+include: [app.yml]
+name: GridAtlasDemo
+options:
+  deploymentTarget:
+    iOS: '26.0'
+packages:
+  GridContracts:
+    path: ../..

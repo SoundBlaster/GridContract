@@ -1,0 +1,41 @@
+@Tutorial(time: 8) {
+    @Intro(title: "Repack an atlas without changing the mesh") {
+        Open the [GridAtlasDemo sample](https://github.com/SoundBlaster/GridContract/tree/main/Examples/GridAtlasDemo) in Xcode on a Mac with the macOS 26 or iOS 26 SDK. Select the GridAtlasDemo scheme and a Mac or simulator destination. Work in a copy of the project.
+    }
+
+    @Section(title: "Choose which flower appears first") {
+        @ContentAndMedia {
+            Open Sources/DemoTiles/Tiles.atlas.swift. Each source PNG is 96 pixels wide and 192 pixels tall. The demo visits the cases in declaration order.
+        }
+        @Steps {
+            @Step {
+                Run the unmodified sample. Find the poppy on the left. Its case is called `red`, and the explicit string selects `poppy.png`.
+
+                @Code(name: "Tiles.atlas.swift", file: "Flowers01.swift")
+            }
+            @Step {
+                Move `cornflower` to the front and build again. The blue flower moves to the left and gets ID 0. The poppy now has ID 2. Leave the three filenames unchanged.
+
+                @Code(name: "Tiles.atlas.swift", file: "Flowers02.swift", previousFile: "Flowers01.swift")
+            }
+        }
+    }
+
+    @Section(title: "Change the sheet while keeping the scene") {
+        @ContentAndMedia {
+            Now hold case order constant. A forced layout can change the packed dimensions while each card still shows its own artwork.
+        }
+        @Steps {
+            @Step {
+                Request one column and three rows. Rebuild. The texture becomes 96 × 576, and the flowers still appear in the same horizontal row on screen. Inspect `Flower.daisy.uvRect` in the debugger. Its vertical origin is now one third.
+
+                @Code(name: "Tiles.atlas.swift", file: "Flowers03.swift", previousFile: "Flowers02.swift")
+            }
+            @Step {
+                Restore the original declaration. The demo returns to a 288 × 192 strip with the poppy first. Run the sample package test again to confirm its expected layout.
+
+                @Code(name: "Tiles.atlas.swift", file: "Flowers04.swift", previousFile: "Flowers03.swift")
+            }
+        }
+    }
+}
