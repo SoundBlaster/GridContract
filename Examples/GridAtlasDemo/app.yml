@@ -1,0 +1,35 @@
+targets:
+  GridAtlasDemo:
+    type: application
+    supportedDestinations: [macOS, iOS]
+    sources:
+      - path: App
+      - path: Sources/DemoTiles
+        excludes: [Tiles]
+      - path: Sources/DemoTiles/Tiles
+        type: folder
+        buildPhase: none
+    dependencies:
+      - package: GridContracts
+        product: GridContracts
+      - package: GridContracts
+        product: GridRealityKit
+    buildToolPlugins:
+      - plugin: GridBuildPlugin
+        package: GridContracts
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.soundblaster.GridAtlasDemo
+        CODE_SIGN_IDENTITY[sdk=macosx*]: '-'
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_VERSION: '6.0'
+        MACOSX_DEPLOYMENT_TARGET: '26.0'
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+schemes:
+  GridAtlasDemo:
+    build:
+      targets:
+        GridAtlasDemo: all
+    run:
+      config: Debug

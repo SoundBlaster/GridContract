@@ -1,0 +1,392 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		11F5B0E3A9CC3D87939E702C /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 92DE7A10D06236A9A95AF61D /* Localizable.strings */; };
+		4BBAADCC227E2F0317EFA393 /* GridRealityKit in Frameworks */ = {isa = PBXBuildFile; productRef = ECC1615C0C3B6275780CB23B /* GridRealityKit */; };
+		54C1A2FAD847E3302122D11D /* GridContracts in Frameworks */ = {isa = PBXBuildFile; productRef = 9F0C49B6C3A73D54E3617B06 /* GridContracts */; };
+		76DD69827BDB50D5A8EE0B6B /* GridAtlasDemoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5190DF3F8DF2C74BFF0743C5 /* GridAtlasDemoApp.swift */; };
+		933B3F853C266C0673998840 /* Tiles.atlas.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFBF049E64CB76C3E291DDA6 /* Tiles.atlas.swift */; };
+		BC912DA2DD36AD3050AEE7B1 /* DemoTiles.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6195F2F9DC9101FC42DCDD9 /* DemoTiles.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		5190DF3F8DF2C74BFF0743C5 /* GridAtlasDemoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GridAtlasDemoApp.swift; sourceTree = "<group>"; };
+		65AD5B32C0EED2B178890A50 /* Tiles */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Tiles; path = Sources/DemoTiles/Tiles; sourceTree = SOURCE_ROOT; };
+		92DE7A10D06236A9A95AF61D /* Localizable.strings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; path = Localizable.strings; sourceTree = "<group>"; };
+		B4EED37B310ADAE8CC074DE2 /* GridAtlasDemo.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = GridAtlasDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BEC62C69E7AC67DE3FAD4141 /* GridContract */ = {isa = PBXFileReference; lastKnownFileType = folder; name = GridContract; path = ../..; sourceTree = SOURCE_ROOT; };
+		C6195F2F9DC9101FC42DCDD9 /* DemoTiles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoTiles.swift; sourceTree = "<group>"; };
+		EFBF049E64CB76C3E291DDA6 /* Tiles.atlas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tiles.atlas.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		35405F0387F9E8C48FD258AD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				54C1A2FAD847E3302122D11D /* GridContracts in Frameworks */,
+				4BBAADCC227E2F0317EFA393 /* GridRealityKit in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A126CE2F34B3BA0D240C8337 = {
+			isa = PBXGroup;
+			children = (
+				65AD5B32C0EED2B178890A50 /* Tiles */,
+				C96808B4CC01BC08B9B25342 /* App */,
+				B7D454E684663826D5D448DC /* DemoTiles */,
+				C2960986044F188369AD12BA /* Packages */,
+				D7E19F819D797D6001D9D1EC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B7D454E684663826D5D448DC /* DemoTiles */ = {
+			isa = PBXGroup;
+			children = (
+				C6195F2F9DC9101FC42DCDD9 /* DemoTiles.swift */,
+				EFBF049E64CB76C3E291DDA6 /* Tiles.atlas.swift */,
+			);
+			name = DemoTiles;
+			path = Sources/DemoTiles;
+			sourceTree = "<group>";
+		};
+		C2960986044F188369AD12BA /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				BEC62C69E7AC67DE3FAD4141 /* GridContract */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		C96808B4CC01BC08B9B25342 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				5190DF3F8DF2C74BFF0743C5 /* GridAtlasDemoApp.swift */,
+				92DE7A10D06236A9A95AF61D /* Localizable.strings */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		D7E19F819D797D6001D9D1EC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B4EED37B310ADAE8CC074DE2 /* GridAtlasDemo.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8563C57D6579D12C353713E9 /* GridAtlasDemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4EAF243EDC2B679C01F8149C /* Build configuration list for PBXNativeTarget "GridAtlasDemo" */;
+			buildPhases = (
+				9EDDE462C20F89AA5CDA10F8 /* Sources */,
+				36A55FF1C65F7874983AADA7 /* Resources */,
+				35405F0387F9E8C48FD258AD /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				633394D345D85B506BFE5056 /* PBXTargetDependency */,
+			);
+			name = GridAtlasDemo;
+			packageProductDependencies = (
+				9F0C49B6C3A73D54E3617B06 /* GridContracts */,
+				ECC1615C0C3B6275780CB23B /* GridRealityKit */,
+			);
+			productName = GridAtlasDemo;
+			productReference = B4EED37B310ADAE8CC074DE2 /* GridAtlasDemo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7CB5E02BC8604E34CD8D3CD2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = F4C04A1C95EEF0E2A4DA6AF4 /* Build configuration list for PBXProject "GridAtlasDemo" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = A126CE2F34B3BA0D240C8337;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				3D5F83B903D760C2D724565D /* XCLocalSwiftPackageReference "../.." */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D7E19F819D797D6001D9D1EC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8563C57D6579D12C353713E9 /* GridAtlasDemo */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		36A55FF1C65F7874983AADA7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				11F5B0E3A9CC3D87939E702C /* Localizable.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9EDDE462C20F89AA5CDA10F8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BC912DA2DD36AD3050AEE7B1 /* DemoTiles.swift in Sources */,
+				76DD69827BDB50D5A8EE0B6B /* GridAtlasDemoApp.swift in Sources */,
+				933B3F853C266C0673998840 /* Tiles.atlas.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		633394D345D85B506BFE5056 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			productRef = FDFF74CA694759F1221D79A3 /* GridBuildPlugin */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		14A0CEBD67AEF48335D70ACF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		3E4BF869D959D4B6FE5CE36E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.soundblaster.GridAtlasDemo;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D80128AA5EC550D0BB1A334C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "-";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.soundblaster.GridAtlasDemo;
+				SDKROOT = auto;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DD087420896BDD40A05DAAB3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = auto;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4EAF243EDC2B679C01F8149C /* Build configuration list for PBXNativeTarget "GridAtlasDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D80128AA5EC550D0BB1A334C /* Debug */,
+				3E4BF869D959D4B6FE5CE36E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F4C04A1C95EEF0E2A4DA6AF4 /* Build configuration list for PBXProject "GridAtlasDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DD087420896BDD40A05DAAB3 /* Debug */,
+				14A0CEBD67AEF48335D70ACF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		3D5F83B903D760C2D724565D /* XCLocalSwiftPackageReference "../.." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../..;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		9F0C49B6C3A73D54E3617B06 /* GridContracts */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GridContracts;
+		};
+		ECC1615C0C3B6275780CB23B /* GridRealityKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = GridRealityKit;
+		};
+		FDFF74CA694759F1221D79A3 /* GridBuildPlugin */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = "plugin:GridBuildPlugin";
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 7CB5E02BC8604E34CD8D3CD2 /* Project object */;
+}
